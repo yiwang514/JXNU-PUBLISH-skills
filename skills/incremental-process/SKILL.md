@@ -60,7 +60,7 @@ allowed-tools: Read, Write, Edit, Grep, Glob, Bash
 
 1. 调用 `/write-conclusion` — 更新涉及学院的当日总结
 2. 调用 `/write-worklog` — 追加增量日志
-3. 执行内容校验，并在主仓库 `test` 分支提交改动
+3. 调用 /validate-and-push — 执行内容校验，并在主仓库 test 分支提交改动
 4. 等待人工审核后再决定是否同步到 `main`
 
 ### 第四步：节流控制
