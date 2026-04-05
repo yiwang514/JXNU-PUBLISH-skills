@@ -124,7 +124,7 @@ allowed-tools: Read, Write, Edit, Grep, Glob, Bash
 - 若通知明确存在报名截止、提交截止、入群截止、收集截止，`end_at` 优先取该截止时间，而不是活动举办时间。
 - 若正文同时出现活动举行时间和报名截止时间，前端限时条优先服务报名窗口，`end_at` 仍取截止时间。
 - 仅提及活动/比赛/会议开始时间但未明确结束时间，且明确属于活动进行型时：`end_at` 默认为 `start_at + 2小时`
-- 若 `end_at` 取的是报名或材料收集截止，`start_at` 默认使用 `published`，避免出现 `start_at > end_at`
+- 若 end_at 取的是报名或材料收集截止，start_at 默认使用 published (需满足 published < end_at)，避免出现 start_at > end_at
 - 若同时存在 `start_at` 与 `end_at`，必须保证 `start_at < end_at`
 - 无法可靠判断：置空，并在 worklog 标注 `time_uncertain`
 
